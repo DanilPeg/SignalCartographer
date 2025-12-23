@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signal Cartographer</string>
+    <string name="generate_map">Generate Map</string>
+    <string name="clear_points">Clear Points</string>
+    <string name="location_permission_required">Location permission is required to scan Wi-Fi signals</string>
+    <string name="tap_to_measure">Tap on the map to measure signal strength</string>
+</resources>
+
